@@ -1,1 +1,1 @@
-[packtpub.com](https://www.pucktpub.coom) - [GitHub Essentials](https://github.com/bmay1/github-essentials)
+[packtpub.com](https://www.packtpub.coom) - [GitHub Essentials](https://github.com/bmay1/github-essentials)
